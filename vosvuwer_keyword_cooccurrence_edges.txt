@@ -1,0 +1,49 @@
+source	target	weight
+Deep Learning	Autism Spectrum Disorder Detection	9
+Deep Learning	Facial Emotion Recognition	9
+Deep Learning	Convolutional Neural Networks	9
+Deep Learning	Transfer Learning	8
+Deep Learning	Image Classification	8
+Deep Learning	Computer Vision	8
+Deep Learning	Deep Neural Networks	8
+Autism Spectrum Disorder Detection	Facial Emotion Recognition	9
+Autism Spectrum Disorder Detection	Convolutional Neural Networks	8
+Autism Spectrum Disorder Detection	Clinical Decision Support	7
+Autism Spectrum Disorder Detection	Real-time Analysis	6
+Autism Spectrum Disorder Detection	Medical AI	7
+Autism Spectrum Disorder Detection	Neurodiagnosis	7
+Autism Spectrum Disorder Detection	Automated Screening	7
+Facial Emotion Recognition	Facial Expression Analysis	9
+Facial Emotion Recognition	Emotion Classification	8
+Facial Emotion Recognition	Computer Vision	8
+Facial Emotion Recognition	Real-time Analysis	6
+EfficientNet	Transfer Learning	8
+EfficientNet	Image Classification	7
+EfficientNet	Convolutional Neural Networks	7
+Transfer Learning	Convolutional Neural Networks	8
+Transfer Learning	Image Classification	7
+Transfer Learning	Deep Neural Networks	7
+Convolutional Neural Networks	Image Classification	8
+Convolutional Neural Networks	Feature Extraction	7
+Convolutional Neural Networks	Deep Neural Networks	8
+Convolutional Neural Networks	Pattern Recognition	7
+Clinical Decision Support	Medical AI	7
+Clinical Decision Support	Risk Assessment	6
+Real-time Analysis	Healthcare Technology	6
+Hyperparameter Optimization	Ensemble Methods	6
+Image Classification	Feature Extraction	7
+Image Classification	Image Processing	7
+Image Classification	Model Performance Evaluation	6
+Feature Extraction	Computer Vision	7
+Feature Extraction	Pattern Recognition	7
+Feature Extraction	Image Processing	7
+Computer Vision	Facial Expression Analysis	8
+Computer Vision	Image Processing	7
+Facial Expression Analysis	Emotion Classification	8
+Emotion Classification	Data Augmentation	6
+Data Augmentation	Image Processing	6
+Medical AI	Healthcare Technology	7
+Neurodiagnosis	Automated Screening	6
+Deep Neural Networks	Ensemble Methods	6
+Model Performance Evaluation	Ensemble Methods	6
+Pattern Recognition	Image Processing	6

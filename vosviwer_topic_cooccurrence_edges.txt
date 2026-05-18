@@ -1,0 +1,37 @@
+source	target	weight
+Deep Learning	Autism Detection	8
+Deep Learning	Facial Emotion Recognition	8
+Deep Learning	CNN Architectures	9
+Deep Learning	Transfer Learning	8
+Deep Learning	Computer Vision	7
+Autism Detection	Facial Emotion Recognition	9
+Autism Detection	Image Classification	7
+Autism Detection	Clinical Decision Support	7
+Autism Detection	Autism Spectrum Disorder (ASD)	8
+Autism Detection	Healthcare AI	6
+Facial Emotion Recognition	CNN Architectures	7
+Facial Emotion Recognition	Facial Expression Analysis	8
+Facial Emotion Recognition	Real-time Analysis	6
+CNN Architectures	Transfer Learning	8
+CNN Architectures	EfficientNet	8
+CNN Architectures	Feature Extraction	7
+CNN Architectures	Neural Network Training	7
+Transfer Learning	EfficientNet	8
+Transfer Learning	Image Classification	6
+EfficientNet	Image Classification	7
+Data Preprocessing	Image Classification	7
+Data Preprocessing	Feature Extraction	6
+Image Classification	Feature Extraction	7
+Image Classification	Model Evaluation	8
+Clinical Decision Support	Autism Detection	8
+Clinical Decision Support	Healthcare AI	7
+Clinical Decision Support	Real-time Analysis	6
+Real-time Analysis	Web-based Dashboard	7
+Real-time Analysis	Batch Processing	6
+Model Evaluation	Hyperparameter Optimization	7
+Model Evaluation	Neural Network Training	7
+Hyperparameter Optimization	Neural Network Training	6
+Computer Vision	Feature Extraction	8
+Computer Vision	Facial Expression Analysis	7
+Autism Spectrum Disorder (ASD)	Healthcare AI	7
+Web-based Dashboard	Batch Processing	6

@@ -1,0 +1,21 @@
+label	value	color
+Deep Learning	85	#1f77b4
+Autism Detection	90	#D62728
+Facial Emotion Recognition	85	#D62728
+CNN Architectures	75	#1f77b4
+Transfer Learning	80	#1f77b4
+EfficientNet	70	#2ca02c
+Data Preprocessing	65	#2ca02c
+Image Classification	72	#1f77b4
+Clinical Decision Support	68	#ff7f0e
+Real-time Analysis	60	#ff7f0e
+Model Evaluation	70	#2ca02c
+Hyperparameter Optimization	65	#2ca02c
+Computer Vision	75	#1f77b4
+Feature Extraction	68	#2ca02c
+Autism Spectrum Disorder (ASD)	88	#D62728
+Facial Expression Analysis	72	#D62728
+Web-based Dashboard	55	#ff7f0e
+Batch Processing	50	#ff7f0e
+Healthcare AI	62	#ff7f0e
+Neural Network Training	70	#1f77b4

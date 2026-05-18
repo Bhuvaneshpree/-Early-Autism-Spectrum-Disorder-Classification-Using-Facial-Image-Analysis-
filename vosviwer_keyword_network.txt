@@ -1,0 +1,26 @@
+label	value	color
+Deep Learning	95	#1f77b4
+Autism Spectrum Disorder Detection	100	#D62728
+Facial Emotion Recognition	95	#D62728
+EfficientNet	75	#2ca02c
+Transfer Learning	88	#1f77b4
+Convolutional Neural Networks	92	#1f77b4
+Clinical Decision Support	70	#ff7f0e
+Real-time Analysis	65	#ff7f0e
+Hyperparameter Optimization	68	#2ca02c
+Image Classification	82	#1f77b4
+Feature Extraction	75	#2ca02c
+Computer Vision	85	#1f77b4
+Facial Expression Analysis	78	#D62728
+Emotion Classification	80	#D62728
+Data Augmentation	72	#2ca02c
+Medical AI	65	#ff7f0e
+Neurodiagnosis	60	#ff7f0e
+Deep Neural Networks	78	#1f77b4
+Model Performance Evaluation	70	#2ca02c
+Healthcare Technology	62	#ff7f0e
+Automated Screening	65	#ff7f0e
+Pattern Recognition	75	#2ca02c
+Ensemble Methods	68	#2ca02c
+Image Processing	75	#2ca02c
+Risk Assessment	65	#ff7f0e
